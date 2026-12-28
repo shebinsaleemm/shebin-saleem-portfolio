@@ -17,6 +17,13 @@ h1,h2{font-family:"Playfair Display",serif;color:var(--green)}h1{font-size:clamp
 .chip{display:inline-block;background:#EAF0EB;color:var(--green);padding:6px 12px;border-radius:999px;margin:4px;font-size:.9rem}
 .timeline{border-left:3px solid var(--gold);padding-left:24px}.job{margin-bottom:28px}.date{color:#8A6D2F;font-weight:700}
 @media(max-width:700px){.hero{grid-template-columns:1fr}section{padding:44px 6%}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+section{animation:fadeUp .8s ease both}
+.card{transition:transform .3s ease,box-shadow .3s ease}.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(18,59,42,.15)}
+.btn{transition:transform .25s ease}.btn:hover{transform:scale(1.04)}
+.chip{transition:transform .2s ease}.chip:hover{transform:translateY(-2px)}
+.photo img{transition:transform .5s ease}.photo:hover img{transform:scale(1.03)}
+html{scroll-behavior:smooth}
 </style></head><body>
 <nav><strong>Shebin Saleem</strong><span><a href="#about">About</a><a href="#skills">What I do</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#contact">Contact</a></span></nav>
 <section class="hero"><div><p style="color:#8A6D2F;font-weight:700">DUBAI, UAE</p><h1>Shebin Saleem</h1><h2>Digital Marketing Executive</h2>
